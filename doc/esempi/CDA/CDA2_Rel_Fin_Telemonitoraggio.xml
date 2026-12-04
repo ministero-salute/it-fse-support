@@ -1,0 +1,1197 @@
+<!--HEADER Relazione Finale di Telemonitoraggio-->
+
+<ClinicalDocument xsi:schemaLocation="urn:hl7-org:v3 CDA.xsd" xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdtc="urn:hl7-org:sdtc">
+	<realmCode code="IT"/>
+	<typeId root="2.16.840.1.113883.1.3" extension="POCD_MT000040UV02"/>
+	<templateId root="2.16.840.1.113883.2.9.10.1.16.3.1" extension="1.0" assigningAuthorityName="HL7 Italia"/>
+	<id root="2.16.840.1.113883.2.9.2.120.4.4" extension="060701.LCNLDE90L47H501Q.20250115105626.P125E489" assigningAuthorityName="Regione Lazio"/>
+	<code code="112062-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Personal health monitoring report">
+		<!--translation code="[CODICE_LOCALE]" codeSystem="[OID_SISTEMA_CODIFICA]" codeSystemName="[DESCRIZIONE_SISTEMA_CODIFICA]" displayName="[DESCRIZIONE_CODICE]"/-->
+	</code>	
+	<title>Relazione Finale di Telemonitoraggio</title>
+	<sdtc:statusCode code="active"/>
+	<effectiveTime value="20250730103000+0100"/>
+	<confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="HL7 Confidentiality" displayName="Normal"/>
+	<languageCode code="it-IT"/>
+	<setId root="2.16.840.1.113883.2.9.2.120.4.4" extension="060701.LCNLDE90L47H501Q.20250115105626.P125E489" assigningAuthorityName="Regione Lazio"/>
+	<versionNumber value="1"/>
+	<recordTarget>
+		<patientRole>
+			<id root="2.16.840.1.113883.2.9.4.3.2" extension="RSSMRA22A01A399Z" assigningAuthorityName="MEF"/>
+			<addr use="H"> 
+				<country>100</country>
+				<state>120</state>
+				<county>RM</county> 
+				<city>Roma</city> 
+				<censusTract>058091</censusTract> 
+				<postalCode>00187</postalCode> 
+				<streetAddressLine>Via Aurora 12</streetAddressLine> 
+			</addr> 
+			<telecom use="HP" value="mailto:prova.provax@gmail.it"/>
+			<telecom use="MC" value="tel:3340000000"/>
+			<patient>
+				<name>
+					<family>Esempio</family>
+					<given>Guido</given>
+				</name>
+				<administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1" codeSystemName="HL7 AdministrativeGender" displayName="MASCHIO"/> 
+				<birthTime value="19600619"/>
+				<guardian>
+					<id root="2.16.840.1.113883.2.9.4.3.2" extension="RSSMRA22A01A399Z" assigningAuthorityName="MEF"/>
+					<guardianPerson>
+						<name>
+							<family>Esempio</family>
+							<given>Guido</given>
+						</name>
+					</guardianPerson>
+				</guardian>
+				<birthplace> 
+					<place>
+						<addr>
+							<country>100</country>
+							<state>120</state>
+							<county>RM</county> 
+							<city>Roma</city> 
+							<censusTract>058091</censusTract>
+						</addr>					
+					</place> 
+				</birthplace> 
+			</patient>
+		</patientRole>	
+	</recordTarget>
+	<author>
+		<time value="20250730093000+0100"/>
+		<assignedAuthor classCode="ASSIGNED">
+			<id root="2.16.840.1.113883.2.9.4.3.2" extension="PROVAX00X00X000Y" assigningAuthorityName="MEF"/>
+			<addr use="HP"> 
+				<country>100</country>
+				<state>120</state>
+				<county>RM</county> 
+				<city>Roma</city> 
+				<censusTract>058091</censusTract> 
+				<postalCode>00184</postalCode> 
+				<streetAddressLine>via Milano 7</streetAddressLine> 
+			</addr> 
+			<telecom use="HP" value="mailto:prova.provax@gmail.it"/> 
+			<telecom use="WP" value="mailto:prova.provax@pec.it"/> 
+			<telecom use="MC" value="tel:3340000000"/>
+			<assignedPerson>
+				<name>
+					<family>Test</family>
+					<given>Matteo</given>
+					<prefix>Dott.</prefix>
+				</name>
+			</assignedPerson>
+			<representedOrganization classCode="ORG" determinerCode="INSTANCE">
+				<id root="2.16.840.1.113883.2.9.4.1.2" extension="120103" assigningAuthorityName="Ministero della Salute"/>
+				<name>XXX</name>
+				<telecom use="WP" value="tel:3340000000"/>
+				<addr use="WP">
+					<country>100</country>
+					<state>120</state>
+					<county>RM</county> 
+					<city>Roma</city> 
+					<censusTract>058091</censusTract>
+					<streetAddressLine>XXX</streetAddressLine>
+				</addr>
+				<asOrganizationPartOf classCode="PART">
+					<id root="2.16.840.1.113883.2.9.4.1.1" extension="120103.xxx" assigningAuthorityName="Ministero della Salute"/>
+					<effectiveTime value="20220307100000+0100"/>				
+				</asOrganizationPartOf>	
+			</representedOrganization>
+		</assignedAuthor>
+	</author>	
+	<dataEnterer typeCode="ENT">
+		<time value="20220730094000+0100"/>
+		<assignedEntity>
+			<id root="2.16.840.1.113883.2.9.4.3.2" extension="PROVAX00X00X000Y" assigningAuthorityName="MEF"/>
+			<addr use="WP">
+				<country>100</country>
+				<state>120</state>
+				<county>RM</county> 
+				<city>Roma</city> 
+				<censusTract>058091</censusTract>
+				<streetAddressLine>via Milano 7</streetAddressLine>
+			</addr>
+			<telecom use="HP" value="mailto:prova.provax@gmail.it"/>
+			<telecom use="MC" value="tel:3340000000"/>
+			<assignedPerson>
+				<name>
+					<family>Prova</family>
+					<given>Filippo</given>
+				</name>
+			</assignedPerson>
+		</assignedEntity>
+	</dataEnterer>	
+	<custodian>
+		<assignedCustodian>
+			<representedCustodianOrganization>
+				<id root="2.16.840.1.113883.2.9.4.1.2" extension="XXX" assigningAuthorityName="Ministero della Salute"/>
+				<name>XXX</name>
+				<telecom use="MC" value="tel:3340000000"/>
+				<addr use="WP">
+					<country>100</country>
+					<state>120</state>
+					<county>RM</county> 
+					<city>Roma</city> 
+					<censusTract>058091</censusTract>
+					<streetAddressLine>Via Venezia 7</streetAddressLine>
+				</addr>
+			</representedCustodianOrganization>
+		</assignedCustodian>
+	</custodian>
+	<informationRecipient>
+		<intendedRecipient>
+				<id root="2.16.840.1.113883.2.9.4.1.2" extension="XXX" assigningAuthorityName="Ministero della Salute"/>
+				<addr use="WP">
+					<country>100</country>
+					<state>120</state>
+					<county>RM</county> 
+					<city>Roma</city> 
+					<censusTract>058091</censusTract>
+					<streetAddressLine>Via Venezia 7</streetAddressLine>
+				</addr>
+				<telecom use="MC" value="tel:3340000000"/>
+				<informationRecipient>
+					<name>
+						<family>Prova</family>
+						<given>Filippo</given>
+					</name>
+				</informationRecipient>
+		</intendedRecipient>
+	</informationRecipient>
+	<legalAuthenticator>
+		<time value="20250730095000+0100"/>
+		<signatureCode code="S"/>
+			<assignedEntity>
+				<id root="2.16.840.1.113883.2.9.4.3.2" extension="PROVAX00X00X000Y" assigningAuthorityName="MEF"/>
+				<addr use="WP">
+					<country>100</country>
+					<state>120</state>
+					<county>RM</county> 
+					<city>Roma</city> 
+					<censusTract>058091</censusTract>
+					<streetAddressLine>Via Tommaso 14</streetAddressLine>
+				</addr>
+				<telecom use="HP" value="mailto:prova.provax@gmail.it"/>
+				<telecom use="MC" value="tel:3340000000"/>
+				<assignedPerson>
+					<name>
+						<family>Prova</family>
+						<given>Paola</given>
+						<prefix>Dott.ssa</prefix>
+					</name>
+				</assignedPerson>
+			</assignedEntity>
+	</legalAuthenticator>	
+	<participant typeCode="REF">
+		<time value="20250730093000+0100"/>
+		<associatedEntity classCode="PROV">
+			<id root="2.16.840.1.113883.2.9.4.3.2" extension="PROVAX00X00X000Y" assigningAuthorityName="MEF"/>
+			<code code="2212" codeSystem="2.16.840.1.113883.2.9.6.2.7" codeSystemName="ISCO-08" displayName="Specialist medical practitioners"/>
+			<addr use="WP">
+				<country>100</country>
+				<state>120</state>
+				<county>RM</county> 
+				<city>Roma</city> 
+				<censusTract>058091</censusTract> 
+				<postalCode>00164</postalCode> 
+				<streetAddressLine>via Corvetto 3</streetAddressLine>
+			</addr>
+			<telecom use="HP" value="mailto:prova.provax@gmail.it"/>
+			<associatedPerson>
+				<name>
+					<family>Test</family>
+					<given>Andrea</given>
+					<prefix>Dott.</prefix>
+				</name>
+			</associatedPerson>
+		</associatedEntity>
+	</participant>			
+	<inFulfillmentOf> 
+		<order classCode="ACT" moodCode="RQO"> 
+			<id root="2.16.840.1.113883.2.9.4.3.9" extension="[NRE]" assigningAuthorityName="MEF"/>
+			<priorityCode code="R" codeSystem="2.16.840.1.113883.5.7" codeSystemName="HL7 ActPriority" displayName="Normale"/>
+		</order> 
+	</inFulfillmentOf> 	
+	
+	<documentationOf> 
+		<serviceEvent>
+			<code code="PROG" codeSystem="2.16.840.1.113883.2.9.5.1.4" codeSystemName="ActCode" displayName="Accesso Programmato"/>
+			<effectiveTime value="20250730073000+0100"/> 
+			<performer typeCode='PRF'>
+				<time>
+					<low value='20250730073000+0100'/>
+					<high value='20250730083000+0100'/>
+				</time>
+				<assignedEntity>
+					<id root="2.16.840.1.113883.2.9.4.3.2" extension="PROVAX00X00X000Y" assigningAuthorityName="MEF"/>
+				</assignedEntity>
+			</performer>
+		</serviceEvent> 
+	</documentationOf> 
+	
+	<!--relatedDocument typeCode="RPLC"> 
+		<parentDocument> 
+			<id root="2.16.840.1.113883.2.9.2.120.4.4" extension="030702.LCNLDE90L47H501Q.20210420112426.F123E45G" assigningAuthorityName="HL7 Italia"/> 
+			<setId root="2.16.840.1.113883.2.9.2.120.4.4" extension="030702.LCNLDE90L47H501Q.20220420112426.DW322E34" assigningAuthorityName="Regione Lazio"/>
+			<versionNumber value="1"/>
+		</parentDocument> 
+	</relatedDocument-->
+
+	<componentOf>
+		<encompassingEncounter>
+			<id root="2.16.840.1.113883.2.9.2.120110.4.6" extension="2011008159" assigningAuthorityName="MEF"/>
+			<code code="VR" codeSystem="2.16.840.1.113883.5.4" codeSystemName="ActCode" displayName="virtual"/>
+			<effectiveTime>
+				<low value="20250730072426+0100"/>
+				<high value="20250730123026+0100"/>
+			</effectiveTime>
+			<location>
+				<healthCareFacility>
+					<id root="2.16.840.1.113883.2.9.4.1.6" extension="120103.XX.49" assigningAuthorityName="Ministero della Salute"/>
+					<code code="CVDX" codeSystem="2.16.840.1.113883.5.111" codeSystemName="Role Code" displayName="Cardiovascular diagnostics or therapeutics unit"/>
+					<location>
+						<name>Ospedale roma 1</name>
+						<addr use="WP">
+							<country>100</country>
+							<state>120</state>
+							<county>RM</county> 
+							<city>Roma</city> 
+							<censusTract>058091</censusTract> 
+							<postalCode>00164</postalCode> 
+							<streetAddressLine>via Corvetto 3</streetAddressLine>					
+						</addr>
+					</location>
+					<serviceProviderOrganization classCode='ORG'>
+						<id root="2.16.840.1.113883.2.9.4.1.2" extension="120103.XX" assigningAuthorityName="Ministero della Salute"/>
+						<asOrganizationPartOf>
+							<id root="2.16.840.1.113883.2.9.4.1.1" extension="120103" assigningAuthorityName="Ministero della Salute"/>
+						</asOrganizationPartOf>
+					</serviceProviderOrganization>
+				</healthCareFacility>
+			</location>		
+		</encompassingEncounter>
+	</componentOf>
+		
+	<!--BODY Relazione Finale di Telemonitoraggio-->
+
+	<component>
+		<structuredBody moodCode="EVN" classCode="DOCBODY">
+			<component typeCode="COMP">
+				<section ID="QUESITO_DIAGNOSTICO">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.648"/>
+					<code code="29299-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Motivo della visita"/>
+					<title> Quesito diagnostico </title>
+					<text> 
+						<paragraph> 
+							Valutazione dell’andamento pressorio e della frequenza cardiaca in paziente iperteso in terapia farmacologica, al fine di verificare il controllo clinico e l’aderenza al trattamento.
+						</paragraph> 
+					</text> 
+					<entry> 
+						<observation classCode="OBS" moodCode="EVN"> 
+							<code code="29298-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Motivo della visita"/>
+							<value xsi:type="CD" code="401.9" codeSystem="2.16.840.1.113883.6.103" codeSystemName="ICD9-CM" displayName="Ipertensione">
+								<!--translation code="XXX" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="[DESC_DIAGNOSI]"/-->
+							</value>
+						</observation> 
+					</entry>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="STORIA_CLINICA">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.649"/>
+					<code code="11329-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Storia Generale"/>
+					<title> Storia Clinica </title>
+					<text>
+						<table>
+							<thead>
+								<tr>
+									<th>Anamnesi Patologica remota</th>
+									<th>Anamnesi Patologica prossima</th>
+									<th>Anamnesi Patologica Fisiologica</th>
+									<th>Anamnesi Familiare</th>
+									<th>Allergie</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td>Paziente affetto da ipertensione arteriosa essenziale, in trattamento farmacologico con ACE-inibitore e diuretico tiazidico. Non riferite allergie note. Terapia farmacologica assunta regolarmente durante il periodo di osservazione.</td>
+									<td>[DESC_ANAMNESI_PP]</td>
+									<td>[DESC_ANAMNESI_FISIO]</td>
+									<td>[DESC_ANAMNESI_FAM]</td>
+									<td>[ALLERGIE]</td>
+								</tr>
+							</tbody>
+						</table>
+					</text>
+					<!--Anamnesi Fisiologica Patologica-->
+					<entry> 
+						<observation moodCode="EVN" classCode="OBS">
+							<templateId root="2.16.840.1.113883.3.1937.777.63.10.650"/>
+							<code code="75326-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Problem"/>  
+							<statusCode code="completed"/>
+							<effectiveTime>
+								<low value="20220330112426+0100"/>
+								<high value="20220404110000+0200"/>
+							</effectiveTime>
+							<value xsi:type="CD" code="34860-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Evaluation and management of hypertension note"/>
+							<!--Cronicità-->
+							<entryRelationship typeCode="REFR" inversionInd="false">
+							    <observation classCode="OBS" moodCode="EVN">
+									<templateId root="2.16.840.1.113883.3.1937.777.63.10.136"/>
+									<code code="89261-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Decorso Clinico"/>
+									<text><reference value="#[REF_CRON]"/></text>
+									<statusCode code="completed"/>
+									<value xsi:type="CE" code="LA18821-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Acute"/>
+							    </observation>
+							</entryRelationship>
+							<!--Stato-->
+							<entryRelationship typeCode="REFR" inversionInd="false">
+								<observation classCode="OBS" moodCode="EVN">
+									<templateId root="2.16.840.1.113883.3.1937.777.63.10.137"/>
+									<code code="33999-4" displayName="Stato" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>  
+									<text>
+										<reference value="#[REF_STATO]"/>
+									</text>
+									<statusCode code="completed"/>
+									<value xsi:type="CE" code="LA16666-2" codeSystem="2.16.840.1.113883.2.9.77.22.11.7" codeSystemName="StatoClinicoProblema" displayName="Active"/>
+								</observation>
+						    </entryRelationship>	
+						</observation>
+					</entry>
+					<!--Anamnesi Familiare-->
+					<entry>
+						<organizer moodCode="EVN" classCode="CLUSTER">  
+							<templateId root="2.16.840.1.113883.3.1937.777.63.10.651"/>
+							<code code="10157-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Storia di malattie di membri familiari"/>
+							<statusCode code="completed"/>
+							<effectiveTime value="20220409121122+0200"/>
+							<subject typeCode="SBJ">
+								<relatedSubject classCode="PRS">
+									<code code="MTH" codeSystem="2.16.840.1.113883.5.111" codeSystemName="RoleCode" displayName="Mother"/>
+									<subject>
+									<name>
+										<family>Test</family>
+										<given>Guido</given>
+									</name>
+									<administrativeGenderCode code="F" codeSystem="2.16.840.1.113883.5.1" codeSystemName="HL7 AdministrativeGender" displayName="Femmina"/> 
+									</subject>
+								</relatedSubject>
+							</subject>
+							<component>  
+								<observation moodCode="EVN" classCode="OBS">
+									<templateId root="2.16.840.1.113883.3.1937.777.63.10.144"/>
+									<code code="52797-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosi codice ICD"/>
+									<text>
+										<reference value="#[REF_OBS]"/>
+									</text>
+									<statusCode code="completed"/>
+									<effectiveTime value="20220406121122+0200"/>
+									<value xsi:type="CD" code="428.3" codeSystem="2.16.840.1.113883.6.103" codeSystemName="ICD9-CM" displayName="INSUFFICIENZA CARDIACA DIASTOLICA"/>
+									<!--Età insorgenza-->
+									<entryRelationship typeCode="SUBJ">
+										<observation classCode="OBS" moodCode="EVN">
+											<templateId root="2.16.840.1.113883.3.1937.777.63.10.145"/>
+											<code code="35267-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Età diagnosi patologia"/>
+											<value xsi:type="PQ" value="10" unit="a"/>
+										</observation>
+									</entryRelationship>	
+									<!--Età Decesso-->
+									<entryRelationship typeCode= "SUBJ">
+										<observation classCode="OBS" moodCode="EVN">
+											<templateId root="2.16.840.1.113883.3.1937.777.63.10.152"/>
+											<code code="39016-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Età decesso"/>
+											<value xsi:type="PQ" value="60" unit="a"/>
+										</observation>
+									</entryRelationship>
+								</observation>
+							</component>
+						</organizer>
+					</entry>	
+					<!--Allergie-->
+					<component typeCode="COMP">
+						<section ID="ALLERGIE">
+							<code code="48765-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Allergie e/o reazioni avverse"/>
+							<title> Allergie </title>
+							<text> 
+								<paragraph> 
+									Allergico a Cefalosporine; Allergia a contatto per lattice; 
+									Allergia a contatto ed inalazione per polvere comune.
+								</paragraph> 
+							</text> 
+							<entry> 
+								<act classCode="ACT" moodCode="EVN">
+									<code nullFlavor="NA"/> 
+									<statusCode code="active"/>
+									<effectiveTime>
+										<low value="20220420101010+0100"/>
+										<!--high value="20220425202020+0100"/-->
+									</effectiveTime>
+									<entryRelationship typeCode="SUBJ">
+										<observation classCode="OBS" moodCode="EVN"> 
+											<code code="52473-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Allergia o causa della reazione"/> 
+											<text>
+												<reference value="#[REF_NOTA1]"/>
+											</text>
+											<statusCode code="completed"/>
+											<effectiveTime>
+												<low value="20220415101010+0100"/>
+												<high value="20220419101010+0100"/>
+											</effectiveTime>
+											<value xsi:type="CD" code="ALG" codeSystem="2.16.840.1.113883.5.4" codeSystemName="ObservationIntoleranceType" displayName="Allergy"/>
+											<!--Descrizione Agente-->
+											<participant typeCode="CSM">
+												<participantRole classCode="MANU">
+													<playingEntity classCode="MMAT">
+														<code code="128488006" codeSystem="2.16.840.1.113883.2.9.77.22.11.2" codeSystemName="AllergenNoDrugs_PSSIT" displayName="Polvere di casa"/>
+													</playingEntity>
+												</participantRole>
+											</participant>
+											<!--Descrizione Reazione-->
+											<entryRelationship typeCode="MFST">
+												<observation classCode="OBS" moodCode="EVN"> 
+													<templateId root="2.16.840.1.113883.3.1937.777.63.10.163"/>
+													<code code="75321-0" displayName= "Obiettività Clinica" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+													<text>
+														<reference value='#[REF_TXT_OBS]'/>
+													</text>
+													<statusCode code="completed"/>
+													<effectiveTime>
+														<low value="20220419101010+0100"/>
+														<high value="20220423101010+0100"/>
+													</effectiveTime>
+													<value xsi:type="CD" code="698.8" codeSystem="2.16.840.1.113883.2.9.77.22.11.4" displayName="ALTRE AFFEZIONI PRURIGINOSE SPECIFICATE" codeSystemName="AllergyReactions_PSSIT"> 
+														<originalText> 
+															<reference value="#[REF_REAZ]"/> 
+														</originalText>
+													</value>
+												</observation>
+											</entryRelationship>										
+											<!--Descrizione Criticità-->
+											<entryRelationship typeCode="SUBJ">
+												<observation classCode="OBS" moodCode="EVN"> 
+													<templateId root="2.16.840.1.113883.3.1937.777.63.10.164"/>
+													<code code="82606-5" displayName="Allergy or intolerance criticality" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+													<text>
+														<reference value="#[REF_TXT_CRIT]"/>
+													</text>
+													<statusCode code="completed"/>
+													<value xsi:type="CD" code="M" codeSystem="2.16.840.1.113883.5.1063" codeSystemName="CriticalityObservation" displayName="Moderate"/>
+												</observation>
+											</entryRelationship>
+											<!--Stato Allergia/Intolleranza-->
+											<entryRelationship typeCode="REFR" >
+												<observation classCode="OBS" moodCode="EVN"> 
+													<templateId root="2.16.840.1.113883.3.1937.777.63.10.165"/>
+													<code code="33999-4" displayName="Stato" codeSystem="2.16.840.1.113883.6.1"	codeSystemName="LOINC"/>
+													<text>
+														<reference value="#[REF_STATO]"/>
+													</text>
+													<statusCode code="completed"/>
+													<value xsi:type="CD" code="LA16666-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Active"/>
+												</observation>
+											</entryRelationship>
+											<!--Note e Commenti-->
+											<entryRelationship typeCode="SUBJ" >
+												<act classCode="ACT" moodCode="EVN">
+													<templateId root="2.16.840.1.113883.3.1937.777.63.10.166"/>
+													<code code="48767-8" displayName="'Annotation Comment" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+													<text>
+														<reference value="#[REF_COMMENTI]"/>
+													</text>
+													<statusCode code="completed"/>
+												</act>
+											</entryRelationship>
+										</observation>
+									</entryRelationship>
+								</act>
+							</entry>			
+						</section>
+					</component>					
+					<!--Terapia Farmacologica in Atto-->
+					<component typeCode="COMP">
+						<section ID="TERAPIA_FARMACOLOGICA_IN_ATTO">
+							<templateId root="2.16.840.1.113883.3.1937.777.63.10.653"/>
+							<code code="10160-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Uso di farmaci"/>
+							<title> Terapia farmacologica in atto </title>
+							<text> 
+								<list> 
+									<item> 
+										<content ID="TF-1">RAMIPRIL RATIOPHARM*2,5 MG COMPRESSE- 10 COMPRESSE IN BLISTER</content> 
+									</item> 
+								</list> 
+							</text>
+							<entry>
+								<substanceAdministration classCode="SBADM" moodCode="EVN">
+									<consumable>
+										<manufacturedProduct>
+											<manufacturedMaterial>
+												<code code="036905014" codeSystem="2.16.840.1.113883.2.9.6.1.5" codeSystemName="AIC" displayName="RAMIPRIL RATIOPHARM*2,5 MG COMPRESSE- 10 COMPRESSE IN BLISTER"/>
+											</manufacturedMaterial>
+										</manufacturedProduct>
+									</consumable>
+								</substanceAdministration>
+							</entry>
+						</section>
+					</component>			
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="PRECEDENTI_ESAMI_ESEGUITI">
+				<templateId root="2.16.840.1.113883.3.1937.777.63.10.656"/>
+					<code code="30954-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Test diagnostici o dati di laboratorio rilevanti"/>
+					<title>Precedenti Esami Eseguiti</title>
+					<text> 
+						<table> 
+							<thead> 
+								<tr> 
+									<th>Precedente Esame Eseguito</th> 
+									<th>Data Esame</th> 
+									<th>Esito</th> 
+								</tr> 
+							</thead> 
+							<tbody> 
+								<tr> 
+									<td>Ecocardiogramma</td> 
+									<td>14/11/2025</td> 
+									<td>Non si sono riscontrate anomalie</td> 
+								</tr> 
+							</tbody> 
+						</table> 
+					</text>
+					<entry> 
+						<observation classCode="OBS" moodCode="EVN"> 
+							<code code="794.31" codeSystem="2.16.840.1.113883.6.103" codeSystemName="ICD-9-CM" displayName="Elettrocardiogramma anormale"/>
+							<effectiveTime>
+								<low value="20220101090000+0200"/> 
+								<high value="20220101103000+0200"/>
+							</effectiveTime>	
+							<value xsi:type="ST"> Valori dell'ECG nella norma</value> 
+						</observation> 
+					</entry> 
+					<entry> 
+						<observationMedia classCode="OBS" moodCode="EVN"> 
+							<value representation="B64" mediaType="image/jpeg">UklGRpYBAABXRUJQVlA4IIoBAADQJQCdASraAQoBPp1On04lpCKiICi4sBOJaW7hdzR/+X8/0x078PTwATsFvSxgpYUbdjBSwo27GClhQ3t04+SDhSSGQpJDIUka8Z4hSSGQpJDIUkhkKSNcbL58kHCkkMhSSGQpI11PWo93HK11IUkhkKSQgVko26kKSQyFJIZCkkMJQ3WupCkkMhSSGQpJDH0RLbqQpJDIUkhkKSQyEeHll21Hu45WupCkkMhRXsy7XrXUhSSGQpJDIUjSosQpJDIUkhkKSQyFJGup61Hu45WupCkkMhSSECslG3UhSSGQpJDIUkhhKG611IUkhkKSQyFJIY+iJbdSFJIZCkkMhSSGQjw8su2o93HK11IUkhkKK8i0qfR1QBN/Um/qTf1Jv6k39Sb+pN/Um/qTf1Jv6k39Sb+pN/UZoAD+/6a0S/J30naRLSJaRLSJaRLSJaRLSJaRLSJaRLSJaRNjozf0sl7fI//wCABvQkfowgAAAAAAAAAAAAAAAAAAHGHyz4Ze4/i1C8+j2/zrmjgA</value> 
+						</observationMedia> 
+					</entry> 					
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="ESAME_OBIETTIVO">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.669"/>
+					<code code="29545-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Osservazioni fisiche"/>
+					<title> Esame Obiettivo </title>
+					<text> 
+						<paragraph> 
+							Nel periodo di osservazione il paziente non riferisce sintomi cardiovascolari rilevanti. Non segnalati episodi di dispnea, dolore toracico o lipotimie.						
+						</paragraph> 
+					</text>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="PRESTAZIONI">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.657"/>
+					<code code="62387-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"  displayName="Interventi"/>
+					<title> Prestazioni </title>
+					<text>
+						<paragraph>
+							<caption>Prestazioni Eseguite</caption>
+						</paragraph>
+						<list>
+							<item ID="Prestazione-1">
+								<table>
+									<thead>
+										<tr>
+											<th>Prestazione 1</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<th>Codice Prestazione</th>
+											<td>67727-8</td>
+										</tr>
+										<tr>
+											<th>Descrizione Prestazione eseguita</th>
+											<td>Heart surgery operation</td>
+										</tr>
+										<tr>
+											<th>Data Prestazione eseguita</th>
+											<td>20220509073749+0100</td>
+										</tr>
+									</tbody>
+								</table>
+								<paragraph>
+									<caption>Procedure Operative Eseguite</caption>
+								</paragraph>
+								<list>
+									<item ID="Procedure-1">
+										<table border = "1">
+											<thead>
+												<tr>
+													<th colspan="2">Procedura 1</th>
+												</tr>
+											</thead>
+											<tbody>
+												<tr>
+													<th>Codice Prestazione Eseguita</th>
+													<td>55122-6</td>
+												</tr>
+												<tr>
+													<th>Codice Procedura Operativa</th>
+													<td></td>
+												</tr>
+												<tr>
+													<th>Descrizione Procedura Operativa</th>
+													<td>Surgical operation note implants</td>
+												</tr>
+												<tr>
+													<th>Quantità</th>
+													<td></td>
+												</tr>
+												<tr>
+													<th>Modalità esecuzione procedura operativa</th>
+													<td></td>
+												</tr>
+												<tr>
+													<th>Strumentazione utilizzata</th>
+													<td></td>
+												</tr>
+												<tr>
+													<th>Parametri descrittivi della procedura</th>
+													<td></td>
+												</tr>
+												<tr>
+													<th>Note</th>
+													<td></td>
+												</tr>
+											</tbody>
+										</table>
+									</item>
+								</list>
+							</item>
+						</list>
+					</text>
+					<entry>
+						<act classCode="ACT" moodCode="EVN"> 
+									<code code="89.7" codeSystem="2.16.840.1.113883.6.103" codeSystemName="ICD9-CM" displayName="Visita generale">
+								<originalText>
+									<reference value="Prestazione – 1"/>
+								</originalText>
+							</code>
+							<effectiveTime value="20220509073749+0100"/>
+							<entryRelationship typeCode="COMP">
+								<procedure classCode="PROC" moodCode="EVN">
+									<code code="89.7" codeSystem="2.16.840.1.113883.6.103" codeSystemName="ICD9-CM" displayName="Visita generale">
+										<originalText>
+											<reference value="#Procedura - 1"/>
+										</originalText>
+									</code>
+									<effectiveTime value="20220509073749+0100"/>
+									<participant typeCode="DEV">
+										<participantRole>
+											<playingDevice>
+												<code code="Z1203020501" codeSystem="2.16.840.1.113883.2.9.6.1.48" codeSystemName="CND" displayName="MISURATORI NON INVASIVI DELLA PRESSIONE ARTERIOSA OSCILLOMETRICI"/>
+											</playingDevice>
+										</participantRole>
+									</participant>
+									<entryRelationship typeCode="COMP">
+										<act classCode="ACT" moodCode="EVN">
+												<code code="48767-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Note e Commenti"/>
+												<text>
+													Non ci sono note aggiuntive
+												</text>
+										</act>
+									</entryRelationship>	
+								</procedure>	
+							</entryRelationship>
+							<!--entryRelationship typeCode="COMP">
+								<substanceAdministration classCode="SBADM" moodCode="PRP">
+									<consumable>
+										<manufacturedProduct classCode="MANU">
+											<templateId root="2.16.840.1.113883.2.9.10.1.6.53"/>
+											<manufacturedMaterial>
+												<code code="037258175" codeSystem="2.16.840.1.113883.2.9.6.1.5" codeSystemName="AIC" displayName="LISINOPRIL EG*20MG 14 CPR"/>
+											</manufacturedMaterial>
+										</manufacturedProduct>
+									</consumable>
+								</substanceAdministration>
+							</entryRelationship-->
+							<!--Branca Specialità-->
+							<entryRelationship typeCode="COMP">
+								<observation classCode="OBS" moodCode="EVN">
+									<templateId root="2.16.840.1.113883.3.1937.777.63.10.703"/>
+									<code code="02" codeSystem="2.16.840.1.113883.2.9.6.1.10" codeSystemName="Branca della prestazione" displayName="Cardiologia"/>
+								</observation>
+							</entryRelationship>
+							<!--Disciplina Specialità-->
+							<entryRelationship  typeCode="COMP">
+								<observation classCode="OBS" moodCode="EVN">
+									<templateId root="2.16.840.1.113883.3.1937.777.63.10.704"/>
+									<code code="08" codeSystem="2.16.840.1.113883.2.9.6.1.9" codeSystemName="Disciplina da associare alla prestazione" displayName="Cardiologia"/>
+								</observation>
+							</entryRelationship>
+						</act>	
+					</entry>
+					<entry>
+						<observationMedia classCode="OBS" moodCode="EVN"> 
+							<value representation="B64" mediaType="image/jpeg">UklGRpYBAABXRUJQVlA4IIoBAADQJQCdASraAQoBPp1On04lpCKiICi4sBOJaW7hdzR/+X8/0x078PTwATsFvSxgpYUbdjBSwo27GClhQ3t04+SDhSSGQpJDIUka8Z4hSSGQpJDIUkhkKSNcbL58kHCkkMhSSGQpI11PWo93HK11IUkhkKSQgVko26kKSQyFJIZCkkMJQ3WupCkkMhSSGQpJDH0RLbqQpJDIUkhkKSQyEeHll21Hu45WupCkkMhRXsy7XrXUhSSGQpJDIUjSosQpJDIUkhkKSQyFJGup61Hu45WupCkkMhSSECslG3UhSSGQpJDIUkhhKG611IUkhkKSQyFJIY+iJbdSFJIZCkkMhSSGQjw8su2o93HK11IUkhkKK8i0qfR1QBN/Um/qTf1Jv6k39Sb+pN/Um/qTf1Jv6k39Sb+pN/UZoAD+/6a0S/J30naRLSJaRLSJaRLSJaRLSJaRLSJaRLSJaRNjozf0sl7fI//wCABvQkfowgAAAAAAAAAAAAAAAAAAHGHyz4Ze4/i1C8+j2/zrmjgA</value> 
+						</observationMedia>
+					</entry>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="CONFRONTO_PRECEDENTI_ESAMI_ESEGUITI">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.694"/>
+					<code code="93126-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Confronto con Precedenti Esami Eseguiti"/>
+					<title> Confronto con Precedenti Esami Eseguiti </title>
+					<text>
+						<paragraph>
+						Rispetto a precedenti rilevazioni, si osserva un miglior controllo dei valori pressori e una maggiore stabilità dei parametri monitorati.
+						</paragraph>
+					</text>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="REFERTO">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.695"/>
+					<code code="47045-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Referto"/>
+					<title>Referto</title>
+					<text>
+						<paragraph>
+							CIl telemonitoraggio evidenzia un adeguato controllo dei parametri cardiovascolari, senza evidenza di valori critici o eventi di allarme nel periodo osservato.
+						</paragraph>
+					</text>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="DIAGNOSI">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.696"/>
+					<code code="29548-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosi"/>
+					<title> Diagnosi </title>
+					<text> 
+						<list> 
+							<item> 
+								<content ID="DIAG1">Ipertensione arteriosa essenziale in discreto compenso terapeutico.</content> 
+							</item> 
+						</list> 
+					</text>
+					<entry> 
+						<observation classCode="OBS" moodCode="EVN"> 
+							<code code="29308-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosi"/>
+							<value xsi:type="CD" code="401.1" codeSystem="2.16.840.1.113883.6.103" codeSystemName="ICD9-CM" displayName="Ipertensione arteriosa benigna"/>
+						</observation> 
+					</entry>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="CONCLUSIONI">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.698"/>
+					<code code="55110-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Conclusioni"/>
+					<title> Conclusioni </title>
+					<text>
+						<paragraph>
+							Il quadro clinico risulta stabile. Il telemonitoraggio si conferma efficace nel supportare il follow‑up clinico e il controllo dei parametri vitali.
+						</paragraph>
+					</text>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="SUGGERIMENTI_MEDICO_PRESCRITTORE">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.699"/>
+					<code code="62385-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Raccomandazioni"/>
+					<title> Suggerimenti per il Medico Prescrittore </title>
+					<text>
+						<paragraph>
+							Si suggerisce il proseguimento della terapia farmacologica in atto e il mantenimento del monitoraggio periodico dei parametri cardiovascolari.
+						</paragraph>
+					</text>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="ACCERTAMENTI_CONTROLLI_CONSIGLIATI">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.701"/>
+					<code code="80615-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Follow-up Consigliato"/>
+					<title> Accertamenti e Controlli Consigliati </title>
+					<text> 
+						<list> 
+							<item> 
+								<content ID="AC-1">
+								Controllo clinico specialistico programmato. Eventuale nuovo ciclo di telemonitoraggio in caso di variazioni cliniche o terapeutiche
+								</content> 
+							</item> 
+						</list> 
+					</text> 
+					<entry>
+						<act classCode="ACT" moodCode="PRP"> 
+							<code code="88.5" codeSystem="2.16.840.1.113883.6.103" codeSystemName="ICD9-CM" displayName="Angiocardiografia con mezzo di contrasto"/> 
+						</act> 
+					</entry>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="TERAPIA_FARMACOLOGICA_CONSIGLIATA">
+					<templateId root="2.16.840.1.113883.3.1937.777.63.10.702"/>
+					<code code="93341-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Farmaci Consigliati"/>
+					<title> Terapia farmacologica Consigliata </title>
+					<text>
+						<paragraph>
+							AMLODIPINA ALTER*5 MG COMPRESSE- 28 COMPRESSE IN BLISTER
+						</paragraph>
+					</text>
+					<entry>
+						<substanceAdministration classCode="SBADM" moodCode="INT">
+							<templateId root="2.16.840.1.113883.3.1937.777.63.10.718"/>
+							<text>
+								<reference value="#[REF_MED]"/>
+							</text>
+							<statusCode code="completed"/>
+							<!--Periodo di inizio e fine della terapia-->
+							<effectiveTime xsi:type="IVL_TS">
+								<low nullFlavor="UNK"/>
+								<high value="20220610121100+0100"/>
+							</effectiveTime>
+							<!--Posologia -->
+							<effectiveTime operator="A" xsi:type="PIVL_TS" institutionSpecified="true">
+								<period value="12" unit="h"/>
+							</effectiveTime>
+							<!--Via di somministrazione-->
+							<routeCode code="PO" codeSystem="2.16.840.1.113883.5.112" codeSystemName="HL7 RouteOfAdministration" displayName="Swallow,oral"/>
+							<!--Sito di somministrazione-->
+							<!--approachSiteCode code="LA" codeSystem="2.16.840.1.113883.5.1052" codeSystemName="ActSite" displayName="left arm"/-->
+							<!--Dose (OPZIONALE)-->
+							<doseQuantity>
+								<low value="20" unit="mg"/>
+								<high value="30" unit="mg"/> 
+							</doseQuantity>
+							<!--Frequenza di erogazione-->
+							<rateQuantity>
+								<low value="5" unit="mg/h"/>
+								<high value="6" unit="mg/h"/> 
+							</rateQuantity>
+							<!--Forma Farmaceutica-->
+							<administrationUnitCode code="46992007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED" displayName="Pill"/>
+							<!--Dettagli del Farmaco-->
+							<consumable>
+								<manufacturedProduct classCode="MANU">
+									<manufacturedMaterial>
+										<code code="037329012" codeSystem="2.16.840.1.113883.2.9.6.1.5" codeSystemName="AIC" displayName="AMLODIPINA ALTER*5 MG COMPRESSE- 28 COMPRESSE IN BLISTER">
+											<translation code="C08CA01" codeSystem="2.16.840.1.113883.6.73" codeSystemName="WHO ATC"  displayName="Amlodipina"/>
+										</code>
+									</manufacturedMaterial>						
+								</manufacturedProduct>
+							</consumable>
+							<participant typeCode="REF">
+								<time value="20220509120000+0100"/>
+								<participantRole>
+									<id root="2.16.840.1.113883.2.9.4.3.2" extension="FCCGDI86H50I470K" assigningAuthorityName="MEF"/>
+									<playingEntity>
+										<name>
+											<family>Esempio</family>
+											<given>Stefania</given>
+										</name>
+									</playingEntity>
+								</participantRole>
+							</participant>
+							<entryRelationship typeCode="COMP">
+							<!--Grammatura-->
+								<observation classCode="OBS" moodCode="EVN">
+									<code code="726527001" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED" displayName="Grammatura"/>
+									<value xsi:type="REAL" value="5"/>
+								</observation>
+							</entryRelationship>
+							<entryRelationship typeCode="COMP">
+							<!--Quantità nella confezione-->
+								<observation classCode="OBS" moodCode="EVN">
+									<code code="92034-8" codeSystem="22.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Quantità nella Confezione"/>
+									<value xsi:type="REAL" value="28"/>
+								</observation>
+							</entryRelationship>
+							<entryRelationship typeCode="COMP">
+							<!--Numero di confezioni-->
+								<supply classCode="SPLY" moodCode="RQO">
+									<quantity value="1"/>
+								</supply>
+							</entryRelationship>
+						</substanceAdministration>
+					</entry>
+				</section>
+			</component>
+			<component typeCode="COMP">
+				<section ID="PARAMETRI_VITALI">
+					<templateId root="2.16.840.1.113883.2.9.10.1.4.2.8"/>
+					<id root="XXX"/>
+					<code code="8716-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Parametri vitali"/>
+					<title>Parametri Vitali</title>
+					<text>
+						<table border="1" width="100%">
+							<thead>
+								<tr>
+									<th >Data</th>
+									<th>Parametro</th>
+									<th>Valore</th>
+									<th>Note</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td>30/04/2020</td>
+									<td>Altezza</td>
+									<td>165 cm</td>
+									<td>&#160;</td>
+								</tr>
+								<tr>
+									<td>30/04/2020</td>
+									<td>Peso</td>
+									<td>58.8 Kg</td>
+									<td>&#160;</td>
+								</tr>
+								<tr>
+									<td>30/04/2020</td>
+									<td>Frequenza cardiaca</td>
+									<td>70</td>
+									<td>&#160;</td>
+								</tr>
+								<tr>
+									<td>30/04/2020</td>
+									<td>Frequenza di respirazione</td>
+									<td>80</td>
+									<td>&#160;</td>
+								</tr>
+								<tr>
+									<td>10/12/2019-20/04/2020</td>
+									<td>Ossigeno</td>
+									<td>98%</td>
+									<td>&#160;</td>
+								</tr>
+							</tbody>
+						</table>
+					</text> 
+					<entry>
+						<organizer classCode="CLUSTER" moodCode="EVN">
+							<templateId root="2.16.840.1.113883.2.9.10.1.4.3.8.1"/>
+							<id root="XXX"/>
+							<code code="8716-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Parametri vitali"/>
+							<statusCode code="completed"/>
+							<effectiveTime value="20200420000000+0100"/>
+							<component typeCode="COMP">
+								<observation classCode="OBS" moodCode="EVN">
+									<templateId root="2.16.840.1.113883.2.9.10.1.4.3.8.2"/>
+									<id root="XXX"/>
+									<code code="8480-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Pressione Sistolica"/>
+									<text>
+										<reference value="#[REF_OBS]"/>
+									</text>
+									<statusCode code="completed"/>
+									<effectiveTime value="20260110121122+0200"/>
+									<repeatNumber value="1"/>
+									<value xsi:type="PQ" value="159" unit="mm[Hg]"/>
+									<interpretationCode code="H" codeSystem="2.16.840.1.113883.5.83" codeSystemName="HL7 ObservationInterpretation" displayName="High"/>
+									<methodCode code="257893003" codeSystem="2.16.840.1.113883.4.642.3.395" codeSystemName="ObservationMethods" displayName="Pressure"/>
+									<targetSiteCode code="RA" codeSystem="2.16.840.1.113883.5.1052" codeSystemName="ActSite" displayName="right arm"/>
+								</observation>
+							</component>
+							<component typeCode="COMP">
+								<observation classCode="OBS" moodCode="EVN">
+									<templateId root="2.16.840.1.113883.2.9.10.1.4.3.8.2"/>
+									<id root="XXX"/>
+									<code code="8462-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Pressione Diastolica"/>
+									<text>
+										<reference value="#[REF_OBS]"/>
+									</text>
+									<statusCode code="completed"/>
+									<effectiveTime value="20220510121122+0200"/>
+									<repeatNumber value="1"/>
+									<value xsi:type="PQ" value="50" unit="mm[Hg]"/>
+									<interpretationCode code="L" codeSystem="2.16.840.1.113883.5.83" codeSystemName="HL7 ObservationInterpretation" displayName="Low"/>
+									<methodCode code="257893003" codeSystem="2.16.840.1.113883.4.642.3.395" codeSystemName="ObservationMethods" displayName="Pressure"/>
+									<targetSiteCode code="RA" codeSystem="2.16.840.1.113883.5.1052" codeSystemName="ActSite" displayName="right arm"/>
+								</observation>
+							</component>
+						</organizer>
+					</entry>
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+							<templateId root="2.16.840.1.113883.2.9.10.1.4.3.8.2"/>
+							<id root="XXX"/>
+							<code code="8302-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Altezza Corporea"/>
+							<text>
+								<reference value="#[REF_OBS]"/>
+							</text>
+							<statusCode code="completed"/>
+							<effectiveTime value="20260509121122+0200"/>
+							<repeatNumber value="1"/>
+							<value xsi:type="PQ" value="160" unit="cm"/>
+						</observation>
+					</entry>
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+							<templateId root="2.16.840.1.113883.2.9.10.1.4.3.8.2"/>
+							<id root="XXX"/>
+							<code code="29463-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Peso"/>
+							<text>
+								<reference value="#[REF_OBS]"/>
+							</text>
+							<statusCode code="completed"/>
+							<effectiveTime value="20260509121122+0200"/>
+							<repeatNumber value="1"/>
+							<value xsi:type="PQ" value="58.8" unit="kg"/>
+						</observation>
+					</entry>
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+							<templateId root="2.16.840.1.113883.2.9.10.1.4.3.8.2"/>
+							<id root="XXX"/>
+							<code code="8867-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Frequenza Cardiaca"/>
+							<text>
+								<reference value="#[REF_OBS]"/>
+							</text>
+							<statusCode code="completed"/>
+							<effectiveTime value="20260509121122+0200"/>
+							<repeatNumber value="1"/>
+							<value xsi:type="PQ" value="70" unit="bpm"/>
+						</observation>
+					</entry>
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+							<templateId root="2.16.840.1.113883.2.9.10.1.4.3.8.2"/>
+							<id root="XXX"/>
+							<code code="9279-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Respiratory rate"/>
+							<text>
+								<reference value="#[REF_OBS]"/>
+							</text>
+							<statusCode code="completed"/>
+							<effectiveTime value="20260509121122+0200"/>
+							<repeatNumber value="5"/>
+							<value xsi:type="PQ" value="80" unit="atti/min"/>
+						</observation>
+					</entry>
+					<entry>
+						<observation classCode="OBS" moodCode="EVN">
+							<templateId root="2.16.840.1.113883.2.9.10.1.4.3.8.2"/>
+							<id root="XXX"/>
+							<code code="2708-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Oxygen saturation in Arterial blood"/>
+							<text>
+								<reference value="#[REF_OBS]"/>
+							</text>
+							<statusCode code="completed"/>
+							<effectiveTime value="20260509121122+0200"/>
+							<repeatNumber value="5"/>
+							<value xsi:type="PQ" value="98" unit="%"/>
+						</observation>
+					</entry>
+				</section>
+			</component>
+			
+			<component typeCode="COMP">
+				<section ID="MONITORAGGIO_SALUTE_PERSONALE">
+					<templateId root="2.16.840.1.113883.2.9.10.1.4.2.14"/>
+					<id root="XXX"/>
+					<code code="64296-7" codeSystem="2.16.840.1.113883.6.1" displayName="Personal health monitoring report automated"/>
+					<title>Monitoraggio salute personale</title>
+					<text>
+						<table border="1" width="100%"> 
+							<caption>23 Marzo 2022 - Emocromo e piastrine</caption> 
+							<thead> 
+								<tr> 
+									<th>Esame</th>
+									<th>Esito</th>
+									<th>Abnormal flag</th>
+									<th>Unità di misura</th>
+									<th> Valori normali </th>
+									<th> Metodo</th> 
+								</tr> 
+							</thead> 
+							<tbody> 
+								<tr align="left"> 
+									<th>HGB - Emoglobina </th>
+									<td> 11.9 </td>
+									<td> * </td>
+									<td>g/dL</td>
+									<td>13.0 - 16.5</td>
+								</tr> 
+								<tr align="left"> 
+									<th>HCT - Ematocrito</th>
+									<td> 34.4</td>
+									<td> * </td>
+									<td> % </td>
+									<td>40.0 - 54.0</td>
+								</tr> 
+								<tr align="left"> 
+									<th>Conteggio piastrine</th>
+									<td>170</td>
+									<td>migl/mm</td>
+									<td>150 - 400</td>
+								</tr> 
+								<tr align="left"> 
+									<td>43</td>
+									<th>Neutrofili</th>
+									<td>%</td>
+									<td>40.0 - 72.0</td>
+								</tr> 
+							</tbody> 
+						</table> 
+						<table border="1" width="100%"> 
+							<caption>12 Aprile 2022 - Creatinina</caption> 
+							<thead> 
+								<tr> 
+									<th>Esame</th>
+									<th>Esito</th>
+									<th>Abnormal flag</th> 
+									<th>Unità di misura</th>
+									<th>Valori normali</th>
+									<th>Metodo</th>
+								</tr> 
+							</thead> 
+							<tbody> 
+								<tr>
+									<th>Creatinina</th>
+									<td>1.1</td>
+									<td>mg/dl</td>
+									<td>0.50 -1.20</td>
+								</tr> 
+							</tbody> 
+						</table> 
+					</text> 
+					<entry>
+						<organizer classCode="BATTERY" moodCode="EVN">
+							<templateId root="2.16.840.1.113883.2.9.10.1.4.3.14.1"/>
+							<code code="2161-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Creatinina nelle urine"/>
+							<statusCode code="completed"/> 
+							<effectiveTime value="20220412100000+0100"/> 
+							<component> 
+								<observation classCode="OBS" moodCode="EVN"> 
+									<templateId root="2.16.840.1.113883.2.9.10.1.4.3.14.2"/>
+									<id root="XXX"/>
+									<code code="2161-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Creatinina nelle urine"/> 
+									<!--code nullFlavor='OTH'/-->
+									<statusCode code="completed"/> 
+									<effectiveTime value="20220412101010+0100"/> 
+									<value xsi:type="PQ" value="1.1" unit="mg/dL"> 
+										<translation value="1.1" code="mg{creat}" codeSystem="2.16.840.1.113883.6.8" codeSystemName="UCUM"/> 
+									</value> 
+									<interpretationCode code="N" codeSystem="2.16.840.1.113883.5.83" codeSystemName="HL7 ObservationInterpretation" displayName="Normal"/>
+									<referenceRange typeCode="REFV"> 
+										<observationRange classCode="OBS" moodCode="EVN.CRT"> 
+										<!--text>
+											<reference value='test'/>
+										</text-->
+											<value xsi:type="IVL_PQ"> 
+												<low value="0.5" unit="mg/dL"/> 
+												<high value="1.2" unit="mg/dL"/> 
+											</value> 
+										</observationRange> 
+									</referenceRange> 
+								</observation> 
+							</component> 
+						</organizer>
+					</entry>		
+				</section>
+			</component>
+			
+			
+			
+			
+		</structuredBody>
+	</component>	
+</ClinicalDocument>
